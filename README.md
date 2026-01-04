@@ -20,5 +20,3 @@ A simple, functional CRUD (Create, Read, Update, Delete) system built with PHP, 
 - **Frontend**: HTML5, CSS3, JavaScript (ES6+)
 - **Server**: Apache (XAMPP/WAMP/MAMP)
 - **Optional**: Bootstrap Icons for UI elements
-
-## 📁 Project Structure
