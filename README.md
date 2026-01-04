@@ -20,3 +20,22 @@ A simple, functional CRUD (Create, Read, Update, Delete) system built with PHP, 
 - **Frontend**: HTML5, CSS3, JavaScript (ES6+)
 - **Server**: Apache (XAMPP/WAMP/MAMP)
 - **Optional**: Bootstrap Icons for UI elements
+
+## 📁 Project Structure
+
+#### **Core PHP Files**
+- **`index.php`** - Displays all tasks in a grid layout with edit/delete options
+- **`create.php`** - Form to add new tasks with JavaScript validation
+- **`edit.php`** - Form to modify existing tasks with pre-filled data
+- **`delete.php`** - Handles task deletion with redirect back to index
+
+#### **PHP Classes (OOP)**
+- **`Database.php`** - Manages MySQL connection and queries using OOP
+- **`Task.php`** - Contains CRUD methods (create, read, update, delete)
+
+#### **Assets**
+- **`style.css`** - Responsive CSS with priority/status color coding
+- **`validation.js`** - Real-time form validation for title and date fields
+
+#### **Database**
+- **`todo_database.sql`** - Complete SQL schema with sample data for testing
